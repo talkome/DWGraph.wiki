@@ -2,12 +2,14 @@ EdgeData
 ========
 Constructor Details
 ===================
-EdgeData
+
+* EdgeData
 public EdgeData​(int src,
 int dest,
 double weight)
-EdgeData
+* EdgeData
 public EdgeData​(EdgeData other)
+
 Method Details
 ==============
 ## toString
