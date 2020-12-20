@@ -1,8 +1,8 @@
 Welcome to the DWGraph wiki!
 
-
 #Pokémon game
 =============
+![alt text](https://i.ibb.co/hBKQgGY/COVER.jpg)
   
 ## About the Game  
 * The purpose of the game is to get the highest score possible.
@@ -36,5 +36,9 @@ There are six different arenas in the game:
 1. Click the green Clone or Download button on the right.
 2. Click the Download ZIP button.
 3. Open the project on your computer.
-
-
+4. Run Ex2.
+5. Enter your ID.
+![alt text](https://i.ibb.co/0VcnBHL/input.png)
+6. Choose a level between 0-23.
+![alt text](https://i.ibb.co/XDRHZGK/messege.png)
+7. Enjoy the game :)
